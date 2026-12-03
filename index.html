@@ -260,7 +260,14 @@ $('#ib').onclick=async()=>{S.info.kb=$('#i2').value;$('#io').textContent='…';$
 sec(){$('#tb').innerHTML=`<form id="fs"><div class="row">${F('p1','Nouveau code','')}${F('p2','Confirmer','')}</div><button class="btn btn-dark">Changer le code</button><p style="font-size:.8rem;margin-top:10px;color:#777">Démo : le code est stocké sous forme de hash SHA-256 dans le navigateur (non sécurisé face à un attaquant). En production : Supabase Auth / Edge Function (CFG.ADMIN_FN).</p></form><h3>Données</h3><button class="sm" id="rs">Réinitialiser le site (démo)</button>`;
 $('#p1').type=$('#p2').type='password';$('#fs').onsubmit=async e=>{e.preventDefault();const a=$('#p1').value;if(a.length<5||a!=$('#p2').value){toast('Minimum 5 caractères, identiques');return}S.adminHash=await sha(a);log('Code modifié');save();toast('Code modifié')};
 $('#rs').onclick=()=>{if(confirm('Tout réinitialiser ?')){localStorage.removeItem('wh_state');location.reload()}}}};
-render();
+render();/* ===== CORRECTIF : stop mouvement + bouton admin ===== */
+clearInterval(auto);
+window.setInterval=function(){return 0};
+$('#track').style.position='relative';
+function go(i){const t=$('#track'),f=t.children;if(!f.length)return;gi=(i+f.length)%f.length;t.scrollTo({left:f[gi].offsetLeft-(t.clientWidth-f[gi].offsetWidth)/2,behavior:'smooth'});dots()}
+(function(){const b=document.createElement('button');b.id='admBtn';b.textContent='⚙';b.setAttribute('aria-label','Administration');
+b.style.cssText='position:fixed;left:14px;bottom:18px;z-index:150;width:50px;height:50px;border-radius:50%;border:1px solid #c9a227;background:#0b0b0c;color:#e8d08a;font-size:1.3rem;cursor:pointer';
+b.onclick=function(){$('#adm').classList.add('on');adm()};document.body.appendChild(b)})();
 </script>
 </body>
 </html>
