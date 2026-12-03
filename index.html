@@ -1,1 +1,266 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE WHITE HOUSE — La Maison Blanche | Résidence meublée haut standing</title>
+<meta name="description" content="THE WHITE HOUSE — La Maison Blanche : résidence meublée haut standing ouverte 24h/24, 7j/7. Confort, sécurité, ascenseur, parking.">
+<meta property="og:title" content="THE WHITE HOUSE — La Maison Blanche">
+<meta property="og:description" content="Résidence meublée haut standing, ouverte 24h/24 toute l'année.">
+<meta property="og:image" content="photos/1000216723.png">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#c9a227;--gold2:#e8d08a;--ink:#0b0b0c;--ink2:#17171a;--cream:#f7f1e3;--white:#fff;--muted:#8a8576;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}section{padding:72px 0}
+.eyebrow{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;font-weight:600}
+h2{font-size:clamp(2rem,6vw,3.2rem);margin:8px 0 14px}.lead{color:#4b473d;max-width:640px}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 .9rem Inter,sans-serif;padding:14px 26px;border-radius:50px;text-decoration:none;transition:.25s}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--ink)}.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px #c9a22755}
+.btn-line{border:1px solid var(--gold2);color:var(--white);background:#0004;backdrop-filter:blur(6px)}.btn-line:hover{background:var(--gold);color:var(--ink)}
+.btn-dark{background:var(--ink);color:var(--gold2)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#demo{background:var(--ink);color:var(--gold2);text-align:center;font-size:.75rem;padding:6px 10px}
+nav{position:sticky;top:0;z-index:50;background:#0b0b0cdd;backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:1.25rem;letter-spacing:.12em;text-decoration:none;font-weight:700}
+nav ul{display:flex;gap:22px;list-style:none}nav a{color:#ddd;text-decoration:none;font-size:.82rem}nav a:hover{color:var(--gold2)}
+#burger{display:none;background:0;border:0;color:var(--gold2);font-size:1.6rem;cursor:pointer}
+@media(max-width:820px){#burger{display:block}nav ul{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;background:var(--ink);padding:18px 24px;gap:14px}nav ul.open{display:flex}}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;background:var(--ink) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0c55,#0b0b0cee)}
+.hero .wrap{position:relative;padding-bottom:70px;animation:up 1s both}
+.hero h1{font-size:clamp(2.8rem,11vw,6.5rem);letter-spacing:.04em}.hero h1 span{color:var(--gold2);display:block;font-size:.4em;letter-spacing:.3em;margin-top:8px}
+.hero p{max-width:520px;margin:18px 0 28px;color:#e8e2d0}.hero .btns{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.badges b{font-weight:500;font-size:.75rem;border:1px solid #c9a22788;padding:6px 14px;border-radius:30px;color:var(--gold2)}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s}.reveal.in{opacity:1;transform:none}
+.dark{background:var(--ink);color:#eee}.dark .lead{color:#bdb7a5}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:34px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 24px #0001}
+.card img{height:210px;width:100%;object-fit:cover}.card div{padding:20px}.card h3{font-size:1.6rem;margin-bottom:8px}
+.card ul{list-style:none;font-size:.88rem;color:#4b473d}.card li{padding:3px 0 3px 18px;position:relative}.card li::before{content:"◆";color:var(--gold);position:absolute;left:0;font-size:.6rem;top:8px}
+.dark .card{background:var(--ink2)}.dark .card ul{color:#bdb7a5}
+.priv{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:30px}
+.priv div{border:1px solid #c9a22755;border-radius:var(--r);padding:22px;text-align:center;font-size:.9rem}.priv i{font-size:1.8rem;display:block;font-style:normal;margin-bottom:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.chip{border:1px solid #c9a22799;background:0;border-radius:30px;padding:8px 16px;cursor:pointer;font:500 .8rem Inter;color:inherit}.chip.on,.chip:hover{background:var(--gold);color:var(--ink)}
+.gal{position:relative}.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 min(78%,380px);scroll-snap-align:center;border-radius:var(--r);overflow:hidden;position:relative;cursor:zoom-in;aspect-ratio:3/4;background:linear-gradient(135deg,#2a2a2e,#444)}
+.track img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.track figure:hover img{transform:scale(1.05)}.track img.x{opacity:0}
+.track figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;font-size:.8rem;color:#fff;background:linear-gradient(transparent,#000b)}
+.arr{position:absolute;top:45%;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#0b0b0ccc;color:var(--gold2);font-size:1.2rem;cursor:pointer}.arr.l{left:-6px}.arr.r{right:-6px}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:16px;flex-wrap:wrap}.dots i{width:8px;height:8px;border-radius:50%;background:#c9a22744;cursor:pointer}.dots i.on{background:var(--gold);width:22px;border-radius:8px}
+#lb{position:fixed;inset:0;z-index:200;background:#000e;display:none;align-items:center;justify-content:center;flex-direction:column}#lb.on{display:flex}
+#lb img{max-height:80vh;max-width:94vw;border-radius:10px;animation:up .4s}#lb p{color:#ddd;margin-top:10px;font-size:.85rem}
+#lb button{position:absolute;background:#0008;color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+#lbx{top:14px;right:14px}#lbp{left:10px}#lbn{right:10px}
+form{display:grid;gap:12px}.row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #cfc7b0;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}label{font-size:.78rem;font-weight:600;color:#5b5648;display:block;margin-bottom:4px}
+.box{background:#fff;border-radius:var(--r);padding:26px;box-shadow:0 6px 24px #0001}
+.map{border-radius:var(--r);overflow:hidden;min-height:320px;background:#e8e2d0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}.map iframe{width:100%;height:380px;border:0}
+.two{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+footer{background:var(--ink);color:#aaa;text-align:center;padding:40px 20px;font-size:.82rem}footer a{color:var(--gold2)}
+#toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--gold2);padding:12px 22px;border-radius:30px;z-index:400;display:none;font-size:.85rem;max-width:90vw}
+/* Concierge */
+#fab{position:fixed;right:18px;bottom:18px;z-index:150;width:60px;height:60px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--gold),var(--gold2));font-size:1.6rem;cursor:pointer;box-shadow:0 8px 24px #0006}
+#chat{position:fixed;right:14px;bottom:90px;z-index:150;width:min(380px,calc(100vw - 28px));height:min(560px,70vh);background:#fff;border-radius:20px;box-shadow:0 20px 60px #0007;display:none;flex-direction:column;overflow:hidden}#chat.on{display:flex}
+#chat header{background:var(--ink);color:var(--gold2);padding:14px 16px;display:flex;justify-content:space-between;font-family:'Cormorant Garamond',serif;font-size:1.1rem}#chat header small{display:block;font:400 .65rem Inter;color:#aaa}
+#msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px;background:#faf7ee}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;font-size:.86rem;white-space:pre-wrap}.m.b{background:#fff;border:1px solid #e4dcc3;align-self:flex-start}.m.u{background:var(--ink);color:#fff;align-self:flex-end}
+.sug{display:flex;gap:6px;flex-wrap:wrap;padding:6px 12px;background:#faf7ee}.sug button{font:.72rem Inter;border:1px solid var(--gold);background:#fff;border-radius:20px;padding:5px 10px;cursor:pointer}
+#chat form{display:flex;gap:6px;padding:10px;border-top:1px solid #eee}#chat input{padding:11px}#chat form button{border:0;background:var(--gold);border-radius:12px;padding:0 16px;cursor:pointer;font-weight:700}
+.typing{opacity:.6;font-style:italic}
+/* Admin */
+#adm{position:fixed;inset:0;z-index:300;background:#000b;display:none;overflow:auto;padding:14px}#adm.on{display:block}
+.ap{background:#fff;max-width:980px;margin:auto;border-radius:20px;padding:22px}.ap h3{font-size:1.5rem;margin:14px 0 8px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.tabs button{border:1px solid #cfc7b0;background:#fff;border-radius:20px;padding:8px 14px;cursor:pointer;font:500 .8rem Inter}.tabs button.on{background:var(--ink);color:var(--gold2)}
+.stats{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.stats div{background:var(--cream);border-radius:14px;padding:16px;text-align:center}.stats b{font:700 2rem 'Cormorant Garamond'}
+.li{border:1px solid #e4dcc3;border-radius:12px;padding:12px;margin:8px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.li img{width:60px;height:60px;object-fit:cover;border-radius:8px}.li>*{flex:0 1 auto}.li .g{flex:1;min-width:140px}
+.sm{padding:6px 10px;font-size:.75rem;border-radius:8px;border:1px solid #cfc7b0;background:#fff;cursor:pointer}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="demo">MODE DÉMONSTRATION — données stockées uniquement sur cet appareil. Configurez Supabase (voir CFG) pour la production.</div>
+<nav><div class="wrap"><a class="logo" href="#top">THE WHITE HOUSE</a><button id="burger" aria-label="Menu">☰</button>
+<ul id="menu"><li><a href="#residence">Résidence</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#equipements">Équipements</a></li><li><a href="#privileges">Privilèges</a></li><li><a href="#securite">Sécurité</a></li><li><a href="#localisation">Localisation</a></li><li><a href="#reserver">Réserver</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<p class="eyebrow">Résidence meublée haut standing · 24h/24 · 7j/7</p>
+<h1 id="hName">THE WHITE HOUSE<span>LA MAISON BLANCHE</span></h1>
+<p id="hTag"></p>
+<div class="btns"><a class="btn btn-gold" href="#reserver">Réserver maintenant</a><a class="btn btn-line" href="#residence">Découvrir la résidence</a></div>
+<div class="badges"><b>Ouvert toute l'année</b><b>Ascenseur</b><b>Grand parking</b><b>Sécurité 24h/24</b></div></div></header>
+
+<section id="residence"><div class="wrap"><p class="eyebrow reveal">La résidence</p><h2 class="reveal">Chaque pièce, pensée pour votre confort</h2><p class="lead reveal" id="intro"></p><div class="grid" id="rooms"></div></div></section>
+
+<section class="dark" id="galerie"><div class="wrap"><p class="eyebrow">Galerie</p><h2>Découvrez chaque détail</h2><div class="chips" id="chips"></div>
+<div class="gal"><button class="arr l" id="gp" aria-label="Précédent">‹</button><div class="track" id="track"></div><button class="arr r" id="gn" aria-label="Suivant">›</button></div><div class="dots" id="dots"></div></div></section>
+
+<section id="equipements"><div class="wrap"><p class="eyebrow reveal">Équipements</p><h2 class="reveal">Tout pour un séjour sans souci</h2><div class="grid" id="equip"></div></div></section>
+
+<section class="dark" id="privileges"><div class="wrap"><p class="eyebrow">Privilèges réservés à nos hôtes</p><h2>Les attentions de la maison</h2><div class="priv" id="priv"></div><p id="promo" style="margin-top:24px;color:var(--gold2)"></p></div></section>
+
+<section id="securite"><div class="wrap"><p class="eyebrow reveal">Sécurité & environnement</p><h2 class="reveal">Sérénité absolue</h2><div class="priv" id="sec" style="color:var(--ink)"></div></div></section>
+
+<section class="dark" id="localisation"><div class="wrap"><p class="eyebrow">Localisation</p><h2>Nous trouver</h2><p class="lead" id="addr" style="margin-bottom:20px"></p><div class="map" id="map"></div><p style="margin-top:16px"><a class="btn btn-gold" id="locBtn" target="_blank" rel="noopener" href="#">Nous localiser</a></p></div></section>
+
+<section id="reserver"><div class="wrap two"><div><p class="eyebrow">Réservation</p><h2>Demandez votre séjour</h2><p class="lead">Votre demande est examinée par notre équipe : <b>aucune réservation n'est confirmée automatiquement</b>. Vous recevez une réponse après vérification de la disponibilité.</p><div class="box" style="margin-top:20px"><h3>Tarifs & conditions</h3><p id="tarifs" style="white-space:pre-wrap"></p></div></div>
+<div class="box"><form id="bk"><div class="row"><div><label for="d1">Arrivée</label><input type="date" id="d1" required></div><div><label for="d2">Départ</label><input type="date" id="d2" required></div></div>
+<div class="row"><div><label for="np">Personnes</label><input type="number" id="np" min="1" max="20" value="2" required></div><div><label for="wa">WhatsApp</label><input type="tel" id="wa" placeholder="+225 …" required></div></div>
+<div><label for="nm">Nom complet</label><input id="nm" required autocomplete="name"></div><div><label for="ms">Message (facultatif)</label><textarea id="ms" rows="3"></textarea></div>
+<button class="btn btn-gold" type="submit">Envoyer ma demande</button><p id="bkr" style="font-size:.85rem"></p></form></div></div></section>
+
+<footer><p class="logo" style="color:var(--gold2)">THE WHITE HOUSE — LA MAISON BLANCHE</p><p style="margin:10px 0" id="ft"></p><p>© <span id="yr"></span> · Résidence ouverte 24h/24, 7j/7 · <a href="#" id="admLink">Espace administrateur</a></p></footer>
+
+<div id="lb" role="dialog" aria-modal="true"><button id="lbx" aria-label="Fermer">✕</button><button id="lbp" aria-label="Précédent">‹</button><img id="lbi" alt=""><p id="lbc"></p><button id="lbn" aria-label="Suivant">›</button></div>
+<button id="fab" aria-label="Ouvrir le concierge">💬</button>
+<div id="chat"><header><div>WHITE HOUSE AI CONCIERGE<small>Disponible 24h/24 · FR / EN</small></div><button id="cx" style="background:0;border:0;color:#fff;font-size:1.2rem;cursor:pointer" aria-label="Fermer">✕</button></header><div id="msgs"></div><div class="sug" id="sug"></div><form id="cf"><input id="ci" placeholder="Votre question…" autocomplete="off"><button>➤</button></form></div>
+<div id="adm"></div><div id="toast"></div>
+
+<script>
+/* ===== CONFIG (intégration production) =====
+ SB_URL / SB_KEY : projet Supabase (clé ANON uniquement, RLS activée : INSERT seul sur `bookings`).
+ AI_ENDPOINT : Edge Function Supabase qui appelle l'API IA ; la clé IA reste CÔTÉ SERVEUR.
+ ADMIN_FN : Edge Function qui vérifie le code admin côté serveur et renvoie un jeton. */
+const CFG={SB_URL:'',SB_KEY:'',AI_ENDPOINT:'',ADMIN_FN:''};
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D='photos/';
+const DEF={ver:1,adminHash:'5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5',
+info:{name:'THE WHITE HOUSE — LA MAISON BLANCHE',tag:'Une résidence meublée haut standing : élégance, confort, propreté et tranquillité, au cœur d\'un quartier huppé.',intro:'THE WHITE HOUSE propose un cadre élégant, confortable, moderne et agréable, ouvert 24h/24, 7j/7, toute l\'année.',tarifs:'Tarifs : à renseigner par l\'administration.',conditions:'Conditions de réservation : à renseigner par l\'administration.',promo:'',whatsapp:'',phone:'',address:'',gps:'',maps:'',social:'',ia:'Tu es WHITE HOUSE AI CONCIERGE, concierge numérique de la résidence. Réponds en français ou en anglais, avec élégance. Utilise UNIQUEMENT la base de connaissances. Si une information manque, dis que tu dois vérifier auprès de l\'administration. N\'invente jamais prix, disponibilités, adresses, services ou promotions.',kb:''},
+rooms:[{t:'Le Hall',ph:'1000216779.png',i:['Mini-salon','Canapé deux places','Table centrale','Séparation décorative','Pots de fleurs','Éclairages LED décoratifs']},
+{t:'Le Dressing',ph:'1000216776.png',i:['Fer à repasser et son support','Cintres dorés pour vêtements et costumes','Serviettes de toilette','Draps de rechange','Tableaux décoratifs','Pots de fleurs']},
+{t:'La Chambre',ph:'1000216723.png',i:['Superbe lit trois places','Abat-jour','Télévision 60 pouces','Netflix et Canal','Internet haut débit illimité','Climatisation Split 2 chevaux','Aquarium décoratif féerique']},
+{t:'La Cuisine',ph:'1000221345.png',i:['Meuble de cuisine importé','Salle à manger','Réfrigérateur','Ustensiles dorés','Four micro-ondes','Chauffe-eau','Cuiseur de riz','Verres','Machine à café','Mixeur']}],
+equip:{t:'Équipements supplémentaires',i:['Machine à laver','Séchoir pour les lessives']},
+priv:['Champagne offert par la maison','Vin offert','Whisky offert','Liqueurs offertes','Sucreries offertes aux hôtes'],
+sec:['Quartier huppé','Environnement bitumé','Accès facile','Bâtiment haut standing','Ascenseur','Grand parking','Sécurité 24h/24','Entretien permanent','Espaces propres et parfumés','Balcon avec magnifique vue'],
+photos:[['1000216723.png','Chambre','Chambre lumineuse et raffinée',1],['1000216722.png','Chambre','Lit trois places, détails dorés'],['1000216724.png','Chambre','Télévision 60 pouces & Canal'],['1000216725.png','Chambre','Accès au dressing'],['1000216779.png','Hall','Le hall d\'accueil'],['1000216780.png','Hall','Séparation décorative'],['1000216718.png','Hall','Mini-salon'],['1000219022.png','Hall','Couloir éclairé'],['1000216776.png','Dressing','Dressing & fer à repasser'],['1000221345.png','Cuisine','Cuisine entièrement équipée'],['1000219023.png','Balcon','Balcon avec vue'],['1000219019.png','Salle de bain','Salle d\'eau en marbre noir'],['1000221343.png','Services','Machine à laver & séchoir'],['1000219026.png','Extérieur','Ascenseur'],['1000219033.jpg','Extérieur','Grand parking'],['1000219031.jpg','Extérieur','Parking sécurisé'],['1000219032.jpg','Extérieur','Façade de l\'immeuble']].map(p=>({src:D+p[0],cat:p[1],cap:p[2],main:!!p[3]})),
+bookings:[],chats:0,log:[]};
+let S;try{S=JSON.parse(localStorage.getItem('wh_state'))}catch(e){}S=Object.assign({},DEF,S||{});S.info=Object.assign({},DEF.info,S.info||{});
+const save=()=>{try{localStorage.setItem('wh_state',JSON.stringify(S))}catch(e){toast('Stockage plein : réduisez les photos importées.')}};
+const log=t=>{S.log.unshift(new Date().toLocaleString('fr-FR')+' — '+t);S.log=S.log.slice(0,30);save()};
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3500)}
+if(CFG.SB_URL)$('#demo').style.display='none';
+const wlink=m=>{const n=(S.info.whatsapp||'').replace(/\D/g,'');return n?`https://wa.me/${n}?text=${encodeURIComponent(m||'Bonjour THE WHITE HOUSE')}`:''};
+
+/* ===== Rendu du site public ===== */
+function render(){const I=S.info,main=S.photos.find(p=>p.main)||S.photos[0];
+if(main)$('.hero').style.backgroundImage=`url("${main.src}")`;
+$('#hTag').textContent=I.tag;$('#intro').textContent=I.intro;$('#tarifs').textContent=I.tarifs+'\n\n'+I.conditions;
+$('#promo').textContent=I.promo?'✦ '+I.promo:'';$('#yr').textContent=new Date().getFullYear();
+$('#rooms').innerHTML=S.rooms.map(r=>`<article class="card reveal"><img loading="lazy" src="${D+esc(r.ph)}" alt="${esc(r.t)}" onerror="this.style.display='none'"><div><h3>${esc(r.t)}</h3><ul>${r.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+$('#equip').innerHTML=`<article class="card reveal"><div><h3>${esc(S.equip.t)}</h3><ul>${S.equip.i.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article><article class="card reveal"><div><h3>Confort inclus</h3><ul><li>Internet haut débit illimité</li><li>Netflix et Canal</li><li>Climatisation Split 2 chevaux</li><li>Ascenseur et grand parking</li></ul></div></article>`;
+$('#priv').innerHTML=S.priv.map(x=>`<div><i>🥂</i>${esc(x)}</div>`).join('');
+$('#sec').innerHTML=S.sec.map(x=>`<div style="background:#fff"><i>✦</i>${esc(x)}</div>`).join('');
+$('#addr').textContent=I.address||'Adresse communiquée sur demande — à renseigner par l\'administration.';
+const q=I.gps||I.address,m=$('#map');
+m.innerHTML=q?`<iframe loading="lazy" title="Carte Google Maps" src="https://www.google.com/maps?q=${encodeURIComponent(q)}&output=embed"></iframe>`:'<p>La carte s\'affichera dès que l\'administrateur aura renseigné l\'adresse ou les coordonnées GPS.</p>';
+$('#locBtn').href=I.maps||(q?'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q):'#localisation');
+$('#ft').innerHTML=[I.phone&&'📞 '+esc(I.phone),wlink()&&`<a href="${wlink()}" target="_blank" rel="noopener">WhatsApp</a>`,I.social&&esc(I.social)].filter(Boolean).join(' · ')||'Contact : à renseigner par l\'administration.';
+gal();io()}
+function io(){const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>o.observe(e))}
+$('#burger').onclick=()=>$('#menu').classList.toggle('open');$('#menu').onclick=()=>$('#menu').classList.remove('open');
+
+/* ===== Galerie ===== */
+let cat='Tout',cur=[],gi=0,auto;
+function gal(){const cats=['Tout',...new Set(S.photos.map(p=>p.cat))];
+$('#chips').innerHTML=cats.map(c=>`<button class="chip ${c==cat?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+cur=S.photos.filter(p=>cat=='Tout'||p.cat==cat);
+$('#track').innerHTML=cur.map((p,i)=>`<figure data-i="${i}" tabindex="0"><img loading="lazy" src="${esc(p.src)}" alt="${esc(p.cap)}" onerror="this.classList.add('x')"><figcaption>${esc(p.cap)}</figcaption></figure>`).join('');
+$('#dots').innerHTML=cur.map((_,i)=>`<i data-i="${i}"></i>`).join('');$('#track').scrollLeft=0;gi=0;dots()}
+function dots(){document.querySelectorAll('#dots i').forEach((d,i)=>d.classList.toggle('on',i==gi))}
+function go(i){const f=$('#track').children;if(!f.length)return;gi=(i+f.length)%f.length;f[gi].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});dots()}
+$('#chips').onclick=e=>{if(e.target.dataset.c){cat=e.target.dataset.c;gal()}};
+$('#gp').onclick=()=>go(gi-1);$('#gn').onclick=()=>go(gi+1);$('#dots').onclick=e=>e.target.dataset.i&&go(+e.target.dataset.i);
+$('#track').addEventListener('scroll',()=>{const f=$('#track').children[0];if(!f)return;const i=Math.round($('#track').scrollLeft/(f.offsetWidth+14));if(i!=gi){gi=Math.min(i,cur.length-1);dots()}},{passive:true});
+const startAuto=()=>{clearInterval(auto);auto=setInterval(()=>go(gi+1),4500)};startAuto();
+['mouseenter','touchstart'].forEach(ev=>$('.gal').addEventListener(ev,()=>clearInterval(auto),{passive:true}));['mouseleave','touchend'].forEach(ev=>$('.gal').addEventListener(ev,startAuto,{passive:true}));
+let li=0,tx=0;function lb(i){li=(i+cur.length)%cur.length;$('#lbi').src=cur[li].src;$('#lbi').alt=cur[li].cap;$('#lbc').textContent=`${cur[li].cap} (${li+1}/${cur.length})`;$('#lb').classList.add('on')}
+$('#track').onclick=e=>{const f=e.target.closest('figure');if(f)lb(+f.dataset.i)};
+$('#lbx').onclick=()=>$('#lb').classList.remove('on');$('#lbp').onclick=()=>lb(li-1);$('#lbn').onclick=()=>lb(li+1);
+$('#lb').addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});$('#lb').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)lb(li+(d<0?1:-1))});
+document.addEventListener('keydown',e=>{if($('#lb').classList.contains('on')){if(e.key=='Escape')$('#lbx').click();if(e.key=='ArrowLeft')lb(li-1);if(e.key=='ArrowRight')lb(li+1)}});
+
+/* ===== Réservation (jamais confirmée automatiquement) ===== */
+const t0=new Date().toISOString().slice(0,10);$('#d1').min=$('#d2').min=t0;
+$('#bk').onsubmit=async e=>{e.preventDefault();const b={id:Date.now(),arrivee:$('#d1').value,depart:$('#d2').value,pers:+$('#np').value,wa:$('#wa').value.trim(),nom:$('#nm').value.trim(),msg:$('#ms').value.trim(),statut:'Nouvelle',date:new Date().toLocaleString('fr-FR')};
+if(b.depart<=b.arrivee){$('#bkr').textContent='La date de départ doit suivre la date d\'arrivée.';return}
+if(CFG.SB_URL){try{await fetch(CFG.SB_URL+'/rest/v1/bookings',{method:'POST',headers:{apikey:CFG.SB_KEY,Authorization:'Bearer '+CFG.SB_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(b)})}catch(x){$('#bkr').textContent='Erreur réseau, réessayez.';return}}
+S.bookings.unshift(b);log('Nouvelle demande : '+b.nom);save();
+$('#bkr').innerHTML='✓ Demande envoyée. <b>Elle n\'est pas encore confirmée</b> : nous vérifions la disponibilité et vous répondons sur WhatsApp.'+(wlink()?` <a href="${wlink(`Bonjour, demande de réservation THE WHITE HOUSE : ${b.nom}, du ${b.arrivee} au ${b.depart}, ${b.pers} personne(s).`)}" target="_blank" rel="noopener">Prévenir via WhatsApp</a>`:'');e.target.reset();$('#np').value=2};
+
+/* ===== Concierge IA ===== */
+const KB=()=>{const I=S.info,k=[];S.rooms.forEach(r=>k.push({k:[r.t.toLowerCase().replace(/^l[ea] /,''),...r.i.map(x=>x.toLowerCase())],a:`${r.t} : ${r.i.join(', ')}.`}));
+k.push({k:['équip','equip','machine','laver','séchoir','amenit'],a:`Équipements supplémentaires : ${S.equip.i.join(', ')}.`},{k:['offert','cadeau','champagne','vin','whisky','liqueur','sucrerie','privil','gift','free'],a:`Privilèges réservés à nos clients : ${S.priv.join(', ')}.`},
+{k:['sécur','secur','parking','ascenseur','lift','quartier','balcon','safe'],a:`Environnement & sécurité : ${S.sec.join(', ')}.`},{k:['horaire','ouvert','24','heure','open','hour'],a:'La résidence est ouverte 24h/24, 7j/7, toute l\'année.'},
+{k:['prix','tarif','coût','combien','price','rate','cost'],a:I.tarifs.includes('à renseigner')?null:I.tarifs},{k:['condition','annul','caution','policy'],a:I.conditions.includes('à renseigner')?null:I.conditions},
+{k:['adresse','où','ou se','localis','address','where','map'],a:I.address?`Adresse : ${I.address}.`:null},{k:['promo','offre','réduction','discount'],a:I.promo||null},{k:['wifi','internet','netflix','canal','tv','télé','clim'],a:'Chambre : Internet haut débit illimité, Netflix et Canal, télévision 60 pouces, climatisation Split 2 chevaux.'},
+{k:['réserv','book','dispon','availab'],a:'Pour réserver, utilisez le formulaire en bas de page. La disponibilité est vérifiée par notre équipe : aucune réservation n\'est confirmée automatiquement.'});
+(I.kb||'').split('\n').filter(l=>l.trim()).forEach(l=>k.push({k:l.toLowerCase().split(/\W+/).filter(w=>w.length>4),a:l}));return k};
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function local(q){const en=/\b(the|do you|have|what|where|price|how|is there|room)\b/i.test(q),n=norm(q),hits=KB().filter(e=>e.k.some(w=>w.length>2&&n.includes(norm(w))));
+const r=hits.filter(h=>h.a).slice(0,3).map(h=>h.a);
+if(r.length)return en?r.join('\n')+'\n(Official information — ask me anything else.)':r.join('\n');
+const w=wlink();return en?'I need to check this with the administration.'+(w?' Please contact us on WhatsApp: '+w:''):'Je dois vérifier cette information auprès de l\'administration.'+(w?' Contactez-nous sur WhatsApp : '+w:'')}
+async function ask(q){if(CFG.AI_ENDPOINT){try{const r=await fetch(CFG.AI_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:q,history:hist.slice(-10)})});if(r.ok)return(await r.json()).reply}catch(e){}}await new Promise(r=>setTimeout(r,600));return local(q)}
+let hist=[];try{hist=JSON.parse(sessionStorage.getItem('wh_chat'))||[]}catch(e){}
+function add(c,t){const d=document.createElement('div');d.className='m '+c;d.textContent=t;$('#msgs').append(d);$('#msgs').scrollTop=1e9;return d}
+function openChat(){$('#chat').classList.add('on');if(!$('#msgs').children.length){if(hist.length)hist.forEach(h=>add(h.r,h.t));else add('b','Bonjour, je suis le WHITE HOUSE AI CONCIERGE. Comment puis-je vous aider ? / How may I help you?'+(CFG.AI_ENDPOINT?'':'\n(Mode démonstration : réponses issues de la base de connaissances locale.)'))}
+$('#sug').innerHTML=['Quels équipements ?','Y a-t-il un parking ?','Qu\'est-ce qui est offert ?','Comment réserver ?','Do you speak English?'].map(s=>`<button type="button">${s}</button>`).join('')}
+$('#fab').onclick=()=>$('#chat').classList.contains('on')?$('#chat').classList.remove('on'):openChat();$('#cx').onclick=()=>$('#chat').classList.remove('on');
+$('#sug').onclick=e=>{if(e.target.tagName=='BUTTON'){$('#ci').value=e.target.textContent;$('#cf').requestSubmit()}};
+async function send(q,out){hist.push({r:'u',t:q});add('u',q);const t=add('b typing','…');const a=await ask(q);t.remove();add('b',a);hist.push({r:'b',t:a});sessionStorage.setItem('wh_chat',JSON.stringify(hist.slice(-40)));S.chats++;save();return a}
+$('#cf').onsubmit=e=>{e.preventDefault();const q=$('#ci').value.trim();if(q){$('#ci').value='';send(q)}};
+
+/* ===== Administration ===== */
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+let tab='dash',authed=false;
+$('#admLink').onclick=e=>{e.preventDefault();$('#adm').classList.add('on');adm()};
+function close(){$('#adm').classList.remove('on')}
+function adm(){const A=$('#adm');
+if(!authed){A.innerHTML=`<div class="ap" style="max-width:380px"><h3>Espace administrateur</h3><p style="font-size:.8rem;color:#777">Code initial : 12345 — à changer dès la première connexion (onglet Sécurité). En production, la vérification doit se faire côté serveur (CFG.ADMIN_FN).</p><form id="lf" style="margin-top:12px"><input type="password" id="lc" placeholder="Code administrateur" autofocus><button class="btn btn-dark">Connexion</button><button type="button" class="btn" id="lx">Annuler</button></form></div>`;
+$('#lx').onclick=close;$('#lf').onsubmit=async e=>{e.preventDefault();const c=$('#lc').value;let ok=false;
+if(CFG.ADMIN_FN){try{ok=(await fetch(CFG.ADMIN_FN,{method:'POST',body:JSON.stringify({code:c})})).ok}catch(x){}}else ok=(await sha(c))===S.adminHash;
+if(ok){authed=true;adm()}else toast('Code incorrect')};return}
+const T={dash:'Tableau de bord',resa:'Réservations',infos:'Informations',photos:'Photos',ia:'Agent IA',sec:'Sécurité'};
+A.innerHTML=`<div class="ap"><div style="display:flex;justify-content:space-between"><h3 style="margin:0">Administration</h3><button class="sm" id="out">Déconnexion ✕</button></div><div class="tabs">${Object.entries(T).map(([k,v])=>`<button data-t="${k}" class="${k==tab?'on':''}">${v}</button>`).join('')}</div><div id="tb"></div></div>`;
+$('#out').onclick=()=>{authed=false;close()};A.querySelector('.tabs').onclick=e=>{if(e.target.dataset.t){tab=e.target.dataset.t;adm()}};tabs[tab]()}
+const F=(id,l,v,t='input')=>`<div><label for="${id}">${l}</label>${t=='ta'?`<textarea id="${id}" rows="4">${esc(v)}</textarea>`:`<input id="${id}" value="${esc(v)}">`}</div>`;
+const tabs={
+dash(){const c=s=>S.bookings.filter(b=>b.statut==s).length,cl=new Set(S.bookings.map(b=>b.wa)).size;
+$('#tb').innerHTML=`<div class="stats"><div><b>${S.bookings.length}</b>Demandes</div><div><b>${c('Confirmée')}</b>Confirmées</div><div><b>${c('En attente')+c('Nouvelle')}</b>À traiter</div><div><b>${c('Annulée')}</b>Annulées</div><div><b>${cl}</b>Clients</div><div><b>${S.chats}</b>Messages IA</div><div><b>${S.photos.length}</b>Photos</div></div><h3>Activité récente</h3>${S.log.map(l=>`<p style="font-size:.82rem">• ${esc(l)}</p>`).join('')||'<p>Aucune activité.</p>'}`},
+resa(){const st=['Nouvelle','En attente','Confirmée','Refusée','Annulée'];
+$('#tb').innerHTML=S.bookings.map(b=>`<div class="li"><div class="g"><b>${esc(b.nom)}</b> · ${esc(b.pers)} pers.<br><small>${esc(b.arrivee)} → ${esc(b.depart)} · ${esc(b.wa)} · reçu ${esc(b.date)}${b.msg?'<br>'+esc(b.msg):''}</small></div><select data-id="${b.id}" style="width:auto">${st.map(s=>`<option ${s==b.statut?'selected':''}>${s}</option>`).join('')}</select>${wlink?`<a class="sm" target="_blank" rel="noopener" href="https://wa.me/${b.wa.replace(/\D/g,'')}">WhatsApp</a>`:''}</div>`).join('')||'<p>Aucune demande. (En mode démo, seules les demandes faites sur cet appareil apparaissent.)</p>';
+$('#tb').onchange=e=>{const b=S.bookings.find(x=>x.id==e.target.dataset.id);if(b){b.statut=e.target.value;log(`${b.nom} → ${b.statut}`)}}},
+infos(){const I=S.info;$('#tb').innerHTML=`<form id="fi">${F('a1','Nom',I.name)}${F('a2','Accroche',I.tag,'ta')}${F('a3','Présentation',I.intro,'ta')}${F('a4','Tarifs',I.tarifs,'ta')}${F('a5','Conditions de réservation',I.conditions,'ta')}${F('a6','Promotion en cours',I.promo)}<div class="row">${F('a7','WhatsApp (format international)',I.whatsapp)}${F('a8','Téléphone',I.phone)}</div>${F('a9','Adresse exacte',I.address)}<div class="row">${F('b1','Coordonnées GPS (lat,lng)',I.gps)}${F('b2','Lien Google Maps',I.maps)}</div>${F('b3','Réseaux sociaux',I.social)}
+<h3>Pièces & équipements (un élément par ligne)</h3>${S.rooms.map((r,i)=>F('r'+i,r.t,r.i.join('\n'),'ta')).join('')}${F('eq','Équipements supplémentaires',S.equip.i.join('\n'),'ta')}${F('pv','Privilèges offerts',S.priv.join('\n'),'ta')}${F('sc','Sécurité & environnement',S.sec.join('\n'),'ta')}<button class="btn btn-gold">Enregistrer</button></form>`;
+$('#fi').onsubmit=e=>{e.preventDefault();const v=i=>$('#'+i).value.trim(),L=i=>v(i).split('\n').map(s=>s.trim()).filter(Boolean);
+Object.assign(S.info,{name:v('a1'),tag:v('a2'),intro:v('a3'),tarifs:v('a4'),conditions:v('a5'),promo:v('a6'),whatsapp:v('a7'),phone:v('a8'),address:v('a9'),gps:v('b1'),maps:v('b2'),social:v('b3')});
+S.rooms.forEach((r,i)=>r.i=L('r'+i));S.equip.i=L('eq');S.priv=L('pv');S.sec=L('sc');log('Informations modifiées');save();render();toast('Enregistré — visible sur le site')}},
+photos(){const cs=[...new Set(S.photos.map(p=>p.cat)),'Chambre','Hall','Cuisine','Dressing','Balcon','Salle de bain','Services','Extérieur'].filter((v,i,a)=>a.indexOf(v)==i);
+$('#tb').innerHTML=`<div class="li"><input id="ns" placeholder="Chemin ou URL (ex: photos/x.jpg)" style="flex:1"><input type="file" id="nf" accept="image/*" style="flex:1"><input id="nc" list="cl" placeholder="Catégorie" style="width:130px"><datalist id="cl">${cs.map(c=>`<option>${esc(c)}`).join('')}</datalist><input id="nl" placeholder="Légende" style="width:150px"><button class="sm" id="na">Ajouter</button></div>`+S.photos.map((p,i)=>`<div class="li" data-i="${i}"><img src="${esc(p.src)}" alt=""><input class="g" data-f="cap" value="${esc(p.cap)}"><input data-f="cat" value="${esc(p.cat)}" style="width:120px"><label style="margin:0"><input type="radio" name="mn" ${p.main?'checked':''} data-a="main" style="width:auto"> principale</label><button class="sm" data-a="up">↑</button><button class="sm" data-a="dn">↓</button><button class="sm" data-a="del">Supprimer</button></div>`).join('');
+const R=()=>{save();render();tabs.photos()};
+$('#na').onclick=()=>{const add=src=>{S.photos.push({src,cat:$('#nc').value||'Autres',cap:$('#nl').value||'Photo'});log('Photo ajoutée');R()},f=$('#nf').files[0];
+if(f){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1400/im.width),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);add(c.toDataURL('image/jpeg',.78))};im.src=r.result};r.readAsDataURL(f)}else if($('#ns').value.trim())add($('#ns').value.trim())};
+$('#tb').oninput=e=>{const r=e.target.closest('[data-i]');if(r&&e.target.dataset.f){S.photos[+r.dataset.i][e.target.dataset.f]=e.target.value;save()}};
+$('#tb').onchange=e=>{if(e.target.dataset.f){render()}};
+$('#tb').onclick=e=>{const a=e.target.dataset.a,r=e.target.closest('[data-i]');if(!a||!r)return;const i=+r.dataset.i,P=S.photos;
+if(a=='main'){P.forEach((p,j)=>p.main=j==i)}if(a=='del')P.splice(i,1);if(a=='up'&&i>0)[P[i-1],P[i]]=[P[i],P[i-1]];if(a=='dn'&&i<P.length-1)[P[i+1],P[i]]=[P[i],P[i+1]];R()}},
+ia(){$('#tb').innerHTML=`${F('i1','Instructions de l\'agent (prompt système, utilisé par l\'API côté serveur)',S.info.ia,'ta')}${F('i2','Base de connaissances additionnelle / réponses officielles (une information par ligne)',S.info.kb,'ta')}<button class="btn btn-gold" id="is" style="margin:10px 0">Enregistrer</button><h3>Tester l'agent</h3><div class="li"><input id="it" class="g" placeholder="Posez une question test…"><button class="sm" id="ib">Tester</button></div><p id="io" style="white-space:pre-wrap;font-size:.88rem"></p>`;
+$('#is').onclick=()=>{S.info.ia=$('#i1').value;S.info.kb=$('#i2').value;log('Base IA mise à jour');save();toast('Base de connaissances enregistrée')};
+$('#ib').onclick=async()=>{S.info.kb=$('#i2').value;$('#io').textContent='…';$('#io').textContent=await ask($('#it').value)}},
+sec(){$('#tb').innerHTML=`<form id="fs"><div class="row">${F('p1','Nouveau code','')}${F('p2','Confirmer','')}</div><button class="btn btn-dark">Changer le code</button><p style="font-size:.8rem;margin-top:10px;color:#777">Démo : le code est stocké sous forme de hash SHA-256 dans le navigateur (non sécurisé face à un attaquant). En production : Supabase Auth / Edge Function (CFG.ADMIN_FN).</p></form><h3>Données</h3><button class="sm" id="rs">Réinitialiser le site (démo)</button>`;
+$('#p1').type=$('#p2').type='password';$('#fs').onsubmit=async e=>{e.preventDefault();const a=$('#p1').value;if(a.length<5||a!=$('#p2').value){toast('Minimum 5 caractères, identiques');return}S.adminHash=await sha(a);log('Code modifié');save();toast('Code modifié')};
+$('#rs').onclick=()=>{if(confirm('Tout réinitialiser ?')){localStorage.removeItem('wh_state');location.reload()}}}};
+render();
+</script>
+</body>
+</html>
