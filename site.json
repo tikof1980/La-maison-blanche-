@@ -1,0 +1,394 @@
+{
+ "v": 2,
+ "info": {
+  "name": "THE WHITE HOUSE — LA MAISON BLANCHE",
+  "tag": "Une résidence meublée haut standing : élégance, confort, propreté et tranquillité, au cœur d'un quartier huppé.",
+  "intro": "THE WHITE HOUSE propose un cadre élégant, confortable, moderne et agréable, ouvert 24h/24, 7j/7, toute l'année.",
+  "tarifs": "Tarifs : à renseigner par l'administration.",
+  "conditions": "Conditions de réservation : à renseigner par l'administration.",
+  "promo": "",
+  "whatsapp": "",
+  "phone": "0507025353",
+  "email": "lamaisonblanchechic@gmail.com",
+  "address": "",
+  "gps": "",
+  "maps": "",
+  "kb": "",
+  "social": ""
+ },
+ "photos": [
+  {
+   "src": "photos/1000216779.png",
+   "cat": "Hall",
+   "cap": "Le hall d'accueil",
+   "main": false,
+   "id": "d1000216779",
+   "tags": "Chambre lumineuse et raffinée",
+   "desc": "Hall avec séparation décorative et mini-salon.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000216780.png",
+   "cat": "Hall",
+   "cap": "Séparation décorative",
+   "main": false,
+   "id": "d1000216780",
+   "tags": "hall, salon, séparation, décoration",
+   "desc": "Séparation décorative lumineuse avec plantes et tableau.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000216718.png",
+   "cat": "Hall",
+   "cap": "Mini-salon",
+   "main": false,
+   "id": "d1000216718",
+   "tags": "hall, salon, canapé",
+   "desc": "Chambre lumineuse et raffinée",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219022.png",
+   "cat": "Hall",
+   "cap": "Couloir éclairé",
+   "main": false,
+   "id": "d1000219022",
+   "tags": "espaces communs, couloir, éclairage",
+   "desc": "Couloir propre et élégamment éclairé.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000216776.png",
+   "cat": "Dressing",
+   "cap": "Dressing & fer à repasser",
+   "main": false,
+   "id": "d1000216776",
+   "tags": "dressing, repassage, fer à repasser, rangement",
+   "desc": "Espace pratique avec fer à repasser et décoration dorée.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000221345.png",
+   "cat": "Cuisine",
+   "cap": "Cuisine entièrement équipée",
+   "main": false,
+   "id": "d1000221345",
+   "tags": "cuisine, salle à manger, réfrigérateur, micro-ondes",
+   "desc": "Cuisine moderne avec salle à manger, réfrigérateur et ustensiles dorés.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219023.png",
+   "cat": "Balcon",
+   "cap": "Balcon avec vue",
+   "main": false,
+   "id": "d1000219023",
+   "tags": "balcon, vue, terrasse",
+   "desc": "Balcon offrant une vue sur la ville.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219019.png",
+   "cat": "Salle de bain",
+   "cap": "Salle d'eau en marbre noir",
+   "main": false,
+   "id": "d1000219019",
+   "tags": "salle de bain, toilettes, lavabo",
+   "desc": "Salle d'eau avec lavabo, miroir et décoration.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000221343.png",
+   "cat": "Services",
+   "cap": "Machine à laver & séchoir",
+   "main": false,
+   "id": "d1000221343",
+   "tags": "lessive, machine à laver, séchoir, chauffe-eau",
+   "desc": "Machine à laver et séchoir pour les lessives.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219026.png",
+   "cat": "Ascenseur",
+   "cap": "Ascenseur",
+   "main": false,
+   "id": "d1000219026",
+   "tags": "ascenseur",
+   "desc": "Ascenseur de l'immeuble.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219033.jpg",
+   "cat": "Parking",
+   "cap": "Grand parking",
+   "main": false,
+   "id": "d1000219033",
+   "tags": "parking, voiture",
+   "desc": "Grand parking de la résidence.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219031.jpg",
+   "cat": "Parking",
+   "cap": "Parking sécurisé",
+   "main": false,
+   "id": "d1000219031",
+   "tags": "parking, voiture",
+   "desc": "Parking intérieur.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/1000219032.jpg",
+   "cat": "Façade",
+   "cap": "Façade de l'immeuble",
+   "main": false,
+   "id": "d1000219032",
+   "tags": "façade, immeuble, extérieur",
+   "desc": "Façade de l'immeuble haut standing.",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/cuisine-mxacpu0zsu0.jpg",
+   "cat": "Cuisine",
+   "cap": "Cuisine",
+   "main": false,
+   "id": "pmx8uvtgr21",
+   "tags": "Cuisine",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/dressing-mxacpxk3fh2.jpg",
+   "cat": "Dressing",
+   "cap": "Dressing",
+   "main": false,
+   "id": "pmx8uvtgr22",
+   "tags": "Dressing",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/services-mxacq0nja31.jpg",
+   "cat": "Services",
+   "cap": "Services",
+   "main": false,
+   "id": "pmx8uvtgr23",
+   "tags": "Services",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/balcon-mxacq3hsxcm.jpg",
+   "cat": "Balcon",
+   "cap": "Balcon",
+   "main": false,
+   "id": "pmx8uvtgr24",
+   "tags": "Balcon",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/exterieur-mxacq64n0jf.jpg",
+   "cat": "Extérieur",
+   "cap": "Extérieur",
+   "main": false,
+   "id": "pmx8uvtgr25",
+   "tags": "Extérieur",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/exterieur-mxacq9v1kk0.jpg",
+   "cat": "Extérieur",
+   "cap": "Extérieur",
+   "main": false,
+   "id": "pmx8uvtgr26",
+   "tags": "Extérieur",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/exterieur-mxacqbxz4d9.jpg",
+   "cat": "Extérieur",
+   "cap": "Extérieur",
+   "main": false,
+   "id": "pmx8uvtgr27",
+   "tags": "Extérieur",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/exterieur-mxacqe08xk5.jpg",
+   "cat": "Extérieur",
+   "cap": "Extérieur",
+   "main": false,
+   "id": "pmx8uvtgr28",
+   "tags": "Extérieur",
+   "desc": "",
+   "date": "2026-12-04"
+  },
+  {
+   "src": "photos/hall-mxacqglaefq.jpg",
+   "cat": "Hall",
+   "cap": "Hall",
+   "main": false,
+   "id": "pmx8uvtgs29",
+   "tags": "Hall",
+   "desc": "Chambre lumineuse et raffinée",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "pmx98rnipi5h",
+   "src": "photos/chambre-mxacqin4q9v.jpg",
+   "cat": "Chambre",
+   "cap": "Chambre",
+   "desc": "Chambre lumineuse et raffinée",
+   "tags": "chambre",
+   "date": "2026-12-04",
+   "main": false
+  },
+  {
+   "id": "pmx98spff3ca",
+   "src": "photos/chambre-mxacqksop29.jpg",
+   "cat": "Chambre",
+   "cap": "Chambre",
+   "desc": "Chambre lumineuse et raffinée",
+   "tags": "chambre",
+   "date": "2026-12-04",
+   "main": false
+  },
+  {
+   "id": "pmx98uztuf3k",
+   "src": "photos/chambre-mxacqmp8yt7.jpg",
+   "cat": "Chambre",
+   "cap": "Chambre",
+   "desc": "Télévision 60 pouces & Canal",
+   "tags": "chambre",
+   "date": "2026-12-04",
+   "main": false
+  },
+  {
+   "id": "pmx98xm7lb4c",
+   "src": "photos/chambre-mxacqoyudfh.jpg",
+   "cat": "Chambre",
+   "cap": "Chambre",
+   "desc": "Lit trois places, détails dorés",
+   "tags": "chambre",
+   "date": "2026-12-04",
+   "main": true
+  },
+  {
+   "id": "pmx99fpu9uj9",
+   "src": "photos/hall-mxacqrat1fb.jpg",
+   "cat": "Hall",
+   "cap": "Hall",
+   "desc": "Chambre lumineuse et raffinée",
+   "tags": "hall",
+   "date": "2026-12-04",
+   "main": false
+  },
+  {
+   "id": "pmx99hvk9pb4",
+   "src": "photos/hall-mxacqtq9f7e.jpg",
+   "cat": "Hall",
+   "cap": "Hall",
+   "desc": "Couloir éclairé",
+   "tags": "hall",
+   "date": "2026-12-04",
+   "main": false
+  }
+ ],
+ "rooms": [
+  {
+   "t": "Le Hall",
+   "ph": "1000216779.png",
+   "i": [
+    "Mini-salon",
+    "Canapé deux places",
+    "Table centrale",
+    "Séparation décorative",
+    "Pots de fleurs",
+    "Éclairages LED décoratifs"
+   ]
+  },
+  {
+   "t": "Le Dressing",
+   "ph": "1000216776.png",
+   "i": [
+    "Fer à repasser et son support",
+    "Cintres dorés pour vêtements et costumes",
+    "Serviettes de toilette",
+    "Draps de rechange",
+    "Tableaux décoratifs",
+    "Pots de fleurs"
+   ]
+  },
+  {
+   "t": "La Chambre",
+   "ph": "1000216723.png",
+   "i": [
+    "Superbe lit trois places",
+    "Abat-jour",
+    "Télévision 60 pouces",
+    "Netflix et Canal",
+    "Internet haut débit illimité",
+    "Climatisation Split 2 chevaux",
+    "Aquarium décoratif féerique"
+   ]
+  },
+  {
+   "t": "La Cuisine",
+   "ph": "1000221345.png",
+   "i": [
+    "Meuble de cuisine importé",
+    "Salle à manger",
+    "Réfrigérateur",
+    "Ustensiles dorés",
+    "Four micro-ondes",
+    "Chauffe-eau",
+    "Cuiseur de riz",
+    "Verres",
+    "Machine à café",
+    "Mixeur"
+   ]
+  }
+ ],
+ "equip": {
+  "t": "Équipements supplémentaires",
+  "i": [
+   "Machine à laver",
+   "Séchoir pour les lessives"
+  ]
+ },
+ "priv": [
+  "Champagne offert par la maison",
+  "Vin offert",
+  "Whisky offert",
+  "Liqueurs offertes",
+  "Sucreries offertes aux hôtes"
+ ],
+ "sec": [
+  "Quartier huppé",
+  "Environnement bitumé",
+  "Accès facile",
+  "Bâtiment haut standing",
+  "Ascenseur",
+  "Grand parking",
+  "Sécurité 24h/24",
+  "Entretien permanent",
+  "Espaces propres et parfumés",
+  "Balcon avec magnifique vue"
+ ],
+ "networks": [
+  {
+   "id": "n1796381623495",
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@la.maison.blanche420?_r=1&_t=ZG-9Bwc1xwLbZx"
+  },
+  {
+   "id": "n1796382510868",
+   "type": "facebook",
+   "url": "https://www.facebook.com/share/1Euj1sGUTj/"
+  }
+ ]
+}
